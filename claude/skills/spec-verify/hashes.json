@@ -1,0 +1,26 @@
+{
+  "fragments": {
+    "step-0-toggles": "fe46f6b7522bc3176df190e30887339745daa391440e3734ea375d8c886da1ac",
+    "step-1-process-overview": "020e0111e747b4d8d737e55cdf6bba38dc170f515201115635c0fbbbf315d42b",
+    "step-10-execution": "4b0f6069aa644c40ebe74b702d3281592b777e828e35ebe371824d6fd0902c0c",
+    "step-11-dod-audit": "ac47ea67c7d8c218fb0e35907e97617d92d86be36142bc35e42e3c77564566ab",
+    "step-12-not-verified": "17fe68fe7e3b069b674381306ad8b165bc169e1469b117419c834a6de5ddb2c9",
+    "step-13-e2e": "4b021981e1486db30561c956f64a169984843795d39f08d802b42d1785f2d134",
+    "step-14-final-regression": "3e8aea5c9ea0dd351aac2e38ba8c602ae6f580b690a5ae9f8121857822c9388c",
+    "step-15-worktree-sync": "f07a46d38ad3be09b0f0be1303243a4061ea6f1214a31ea11dde5d6e7918e7aa",
+    "step-16-post-merge": "f891bd51df48d4f1e1369ff0dc2e40fc25bca8f9b961e8cdc2bc7afb94197c55",
+    "step-17-check-feedback": "3e3e1ec34882a389a478e6e5c757f7a2308abee653adf112b8e8f6ce59cf6b0b",
+    "step-18-review-gate": "78ced25df12b5bf6e9ca5d21628bcefce23c54e6ab22b93032a7acd5dc805208",
+    "step-19-update-status": "36088b4c47ff86e475755b57a710ce362b8e550f066abf5f1da8ffeec578fa1e",
+    "step-2-classify-runtime": "81ab84e6276d7fc19c33871f1d01ba17079370540d12c8c55a007caa33e55f68",
+    "step-3-phase-a-cleanup-stale": "9413f09cf3e269032298ed8950db27355f051aa28f470c7f40e8d855464d4385",
+    "step-4-launch-review": "4e631feb8e5eb7b9eef6b164135165fe6e92a48fb6877f6b4fed8b655c699f8a",
+    "step-5-automated-checks": "c06f51bb8725aab2854d4d271c191b55376b322e77074edd3f19c8c2dd28dd91",
+    "step-6-feature-parity": "8f62f20302c231d5bedaca3dc0b06018747209ef735e9dcbb81bbf81251f987c",
+    "step-7-collect-results": "6a023efe492c92bc34ecdb6beebbeefa2347c4c88233ebbfb161ded01ab575fa",
+    "step-8-reverify": "66948bb806f9788dde53111e35769af1ee192550c2a6511f7d40aeff91fb6fba",
+    "step-9-phase-b-build": "1603435e01b5b2d2374227b1b555c5947e785bcd42e68bd840d294818c74fd63"
+  },
+  "skill": "spec-verify",
+  "version": 1
+}

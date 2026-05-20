@@ -1,0 +1,17 @@
+{
+  "fragments": {
+    "step-1-reference": "e9bed21fd3f98eae4974a643317c791d4d5d5c1fb0aeff6999f40c7cae381728",
+    "step-10-cross-check": "bcee193a2ecaedaf8f0ec7c3b863623c52f0d3ccd21b3fe499e555617812a574",
+    "step-11-summary": "e0357692db0cd77876b166d381e06abf3fda719bdf837a155676b71fd442cf96",
+    "step-2-read": "02ceee372c3f2d9ef5fc935882e4b887c362eb786fa56a2de1e1d87d0fde4be6",
+    "step-3-migrate": "b826cfac13301bd9b401571bbaf1d66019692aa3d1fa668a7341da28c23680c6",
+    "step-4-audit": "c290537f56089e77634a7d29620c2c36444374b0d3e7556c927db2392ce4cb96",
+    "step-5-explore": "b2d368fd06eb286f5d248e7e76497d69deeb29cc1f68d3dffcac8e826a217812",
+    "step-6-compare": "c1f09d1ffa2e6b1c735f0776f690f3aa25fed41616e26d790fab5ac6c073ab1c",
+    "step-7-sync-project": "dc3d083b8edbe5e3dc59cdea9a883f080da2d60c4a2b8fd4984a0a7ef9f9b18e",
+    "step-8-sync-mcp": "14d6a6e7c2ff3cb8e7a3477fbab2be4bb6799bafccac3a5a04460708cb5d9b22",
+    "step-9-discover": "bf3d9675df2c6dae0e3e0ad5fd23432936991c37316b74227f8a3a016c41897f"
+  },
+  "skill": "setup-rules",
+  "version": 1
+}

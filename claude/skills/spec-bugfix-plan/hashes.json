@@ -1,0 +1,16 @@
+{
+  "fragments": {
+    "step-0-toggles": "40bb77643e363d89acc7675bb30b67755426c8b1d935292bb4344e41a141e9e9",
+    "step-1-red-flags": "e5faddac2c400f4a83a5ced61585c6f22e65d658f2ab3ff6063dabb4c3668e93",
+    "step-2-create-header": "dcfa248bde95cf722ca57d7b956e40e11100888b1ce673d4d2adfb7ce87593bd",
+    "step-3-investigation": "0872ca3339c7a3f8f193abfe5a6b7b00f35b77f490b0f376e56c347f3121bfaa",
+    "step-4-plan-fix": "dfb11e92e8cdf5a7c2441b2026a1644a0db28967b7559ee1ce2c6504c54fdb72",
+    "step-5-write-plan": "5c6e6f890927ff123749bb149f6032f63793467a925a4d44c50a9dbeec19bed2",
+    "step-6-annotation-check": "8a0b162b01b614dbbf7544bac586427fecb0c2634242a7f137570181e015990b",
+    "step-7-codex-review": "3c1507e68b05168d87c1cdef39c3be22151d676597521441d79d52f648a6b981",
+    "step-8-approval": "eae45f0a2761771b912be87c84abdb9c08bff71ac395e467d6d4c0605e5ae81f",
+    "step-9-continuing": "dbbabd53ff2968cdb72b004f8354e9f091854c08e81f772869b9b1933c3d08f3"
+  },
+  "skill": "spec-bugfix-plan",
+  "version": 1
+}

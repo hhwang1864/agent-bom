@@ -1,0 +1,13 @@
+{
+  "fragments": {
+    "step-1-read-plan": "c3846d9eb4938db3b093162fa34db500fc598f577e49b14d27e980823c887dd2",
+    "step-2-detect-worktree": "425bda555165206df297d2f703fc2f1343302a75adc2b5c89a7038deaecf39ee",
+    "step-3-setup-tasks": "5b770df1caf13474d25940ff6ab9757150cc742a3a1262c5d0a392f7322027ab",
+    "step-4-tdd-loop": "e067554dc9e68a11d4b8428d802ec1133d39c1df02b736352ea1eb31bcddf336",
+    "step-5-update-plan": "532771ceeb8c3ce4b80c521d39466ea797745119625d5ea3e4ad80713ad00910",
+    "step-6-completion": "b00414e76d2280e3b1a0897e28fa703e66ac3ef2d26eb25f45ae2af727be4801",
+    "step-7-migration-additions": "f6b6c7115106da5c9cf78b0c82d192338ab53b420b89725b1b2c6c88c5edabc6"
+  },
+  "skill": "spec-implement",
+  "version": 1
+}

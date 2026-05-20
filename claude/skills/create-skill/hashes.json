@@ -1,0 +1,14 @@
+{
+  "fragments": {
+    "step-1-reference": "aaff6317895c85d320e8b963947bc3a9f19ea9028fab32189aad1ebbac142b13",
+    "step-2-understand": "7e04d71e3e4a4cebea5853e6d771d392c04255f537bd00aa188a3ac455decd37",
+    "step-3-check": "63c9f58c153c40c77ee7071a3e59cb941db30f196e3c361464195f9644d9fda7",
+    "step-4-create": "0b1bfac9a39e631d44e15c048c707b18cb23055676f7b823b88fd7697fad29c5",
+    "step-5-quality": "5e88a1ddbb13696d31932c64bac6d46883fc54c32e110d2a62c316d4ff291826",
+    "step-6-test": "06883d1ccce331fda94a696fdc63c0b870c3c05021a6e5feed91ac56b82157e6",
+    "step-7-anti-patterns": "c89e0fca47ccac61a9bb400178f5321f7e4dff87ddfa0326bd5e201a0a358747",
+    "step-8-example": "8a3f0618a08dea527f5e73c0d79868498c4387f496d726006c6b1b83a576ebfe"
+  },
+  "skill": "create-skill",
+  "version": 1
+}

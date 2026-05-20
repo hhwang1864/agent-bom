@@ -1,0 +1,20 @@
+{
+  "fragments": {
+    "step-0-toggles": "251d78cfebdc0cd03cab33eb7de7f05964fbc34d41d2c16e0e047d14d90460b6",
+    "step-1-asking-questions": "c636fbbb52e6c298dfcab10fde7d52612522efa2e0b5450328e411217f9cfa9f",
+    "step-10-write-plan": "069d72b15d7f76d013a69e571ac839d027ce027d0175cc64c8768631c7b87f61",
+    "step-11-plan-verification": "7ff642a4fc1436a776c7850b3f340f9e89b28f529be897655c23b7dfb8a30c59",
+    "step-12-annotation-check": "0adbe3d060a1be9aa65eac95bd37de8b1d9efbee1c42121205e38beaa0ce19e9",
+    "step-13-approval": "f12e243964afddd8677059aa6f69bd0752b416dac4ca842e326befc5bd5411f8",
+    "step-2-extending-plans": "c13d44d34fc130792612b10cb8b3913e3d771e794bd71ec80c386582bcd7d1e3",
+    "step-3-migration-tasks": "b7108d424e7f6a8c49c4a403dc2f7578b7236ce562376a07013ea3d8bcd29b38",
+    "step-4-create-header": "74d7c52571d65c8997bf860e419084d214de350a8762d096336d77458506caec",
+    "step-5-task-understanding": "f2f3d5dd4571bc1ece5f6d80485ed4e8f92da712ef736e6186cff1f86d5f5658",
+    "step-6-exploration": "d557269517c3e3bca7192354bef3d4cf4f679f13ccf809a5c85a60f2d54b6792",
+    "step-7-approach": "14edb1f96d9082c5eae7aa0f5874a541f35a4d48c93f1845e3160e9cd1b9dd67",
+    "step-8-implementation-planning": "76d2bba238ac41415a40fc607862684cf5ebeb77e618619acf355fa6a0466ef3",
+    "step-9-e2e-scenarios": "3825f90af751999b1a276649c9e673312bf31974ac1251bddf87a0ad7f88fc6a"
+  },
+  "skill": "spec-plan",
+  "version": 1
+}

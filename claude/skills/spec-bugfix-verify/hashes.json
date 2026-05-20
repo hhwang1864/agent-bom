@@ -1,0 +1,17 @@
+{
+  "fragments": {
+    "step-1-test-suite": "f4c98c3be84ecd8de64c0f3d78d2eb7eccc744ee64fddc3bf8d60dc44098d965",
+    "step-10-code-review-gate": "8f761b9ba3db7f71f3d59fa4f2de6f2190eba7187516f82cea700087fecd564e",
+    "step-11-update-status": "ed66e6cc4df719748e91b6eab55449355b927d27848f9c70fe9be2346a1f76c2",
+    "step-2-verify-fix": "a142d32497ff4b4623e90ebc48296db2cc7a8b2c7645c561c3b3d644b7884cd6",
+    "step-3-quality-checks": "11f1e9a89e32d1bd92f949dbad3159fefe6a6b1d994d2c7065ac67c36d8365b2",
+    "step-4-plan-verify": "3d0123b13c5ebda2a8f85bcf37e524b283ab7899eac6bc680ab945204f6eb0b7",
+    "step-5-runtime-verification": "9a7be4b6685535999724d0a7aaa4032903efa3e4f7cdbbc24b5c6c391ddb9b0e",
+    "step-6-verification-scenario": "d0d3914e7c7d8e324b072d60ed36f8b646b229ce474c8cca978b7377232b1bb6",
+    "step-7-final-worktree-sync": "5bea2d84d4ec83d83b7f856b7c57c745b934069ed184b3f2cca052e3376180dd",
+    "step-8-post-merge-verify": "05cd81bd1553e8b1e0b6b70c602cc6ff64ae50907262c27dc0761564a9243824",
+    "step-9-check-feedback": "4889b145a115b355eda00ab911ef7c0126bea3d1d84f409b53e2070cdc065332"
+  },
+  "skill": "spec-bugfix-verify",
+  "version": 1
+}

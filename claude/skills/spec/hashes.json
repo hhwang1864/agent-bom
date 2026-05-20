@@ -1,0 +1,9 @@
+{
+  "fragments": {
+    "step-0-permission-mode": "a7aed362c545139aab2d177259d7a269414a1cbadc8c7bca9a58b62769039eaa",
+    "step-1-parse-route": "bdaf5aca38caa6d6dd22ee0be5f02a8ce85b909c7025b28883ed87d7c129ddf4",
+    "step-2-status-dispatch": "d505a777b90a3769e59a62362cdb456be4078d3289f75a3f88d770f6b50a44d1"
+  },
+  "skill": "spec",
+  "version": 1
+}

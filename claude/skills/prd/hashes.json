@@ -1,0 +1,15 @@
+{
+  "fragments": {
+    "step-1-understand": "0993aa018c46626f680146d22af2f7b0578883ec8365037d720c7ad1b1cf96bc",
+    "step-2-research": "997b2a021e582f7aa7aa0f7b46f8582738f0ab521f87a28d867a9206a0c7441f",
+    "step-3-clarify": "ba3e36cacef0859a781c9c25db4501b1d613b760728675d3dd143d7fe278fac3",
+    "step-4-propose": "888c543ad0f146d1b9a485e4d4b90b3738f8f7294bb24df5c00de1eee77a4371",
+    "step-5-converge": "45608769b358e8ce5f2aaf3259a237bf34b76517a50d0c5e206950c1b4bd1ff5",
+    "step-6-write-prd": "1dc2490c00762d9918a948cddebe00220c5d281866349b716c3aa44043b55d50",
+    "step-7-handoff": "3a55769f2ad5409f9e61d28b131f49458ae92e1039af62416b831d483a502a95",
+    "step-8-anti-patterns": "bfd751e31a1a6de73a3aa63fd18095b52c40c90f41e47dd24cf2a4e4a4d8ad64",
+    "step-9-key-principles": "b17bafc55659879fd0e1d23b1ae3831d07effb93f16c902e814533668bf5b510"
+  },
+  "skill": "prd",
+  "version": 1
+}
